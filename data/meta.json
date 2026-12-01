@@ -34,27 +34,27 @@
     "Interaction counts are snapshots and grow over time; dates are UTC.",
     "Reposts and off-topic posts were excluded."
   ],
-  "last_updated": "2026-11-30T14:32:18+00:00",
+  "last_updated": "2026-12-01T14:24:38+00:00",
   "counts": {
-    "total": 9269,
-    "hi": 747,
-    "hand": 856,
-    "keyword": 8413
+    "total": 9482,
+    "hi": 769,
+    "hand": 878,
+    "keyword": 8604
   },
   "date_range": [
     "2026-09-01",
-    "2026-11-30"
+    "2026-12-01"
   ],
-  "last_update_note": "merged 1035 raw file(s): +157 new, 17030 refreshed",
+  "last_update_note": "merged 1052 raw file(s): +213 new, 17260 refreshed",
   "replies": {
-    "posts": 747,
-    "posts_with_replies": 558,
-    "raw": 10518,
-    "kept": 9741,
+    "posts": 769,
+    "posts_with_replies": 571,
+    "raw": 10628,
+    "kept": 9844,
     "dropped": {
       "spam": 64,
-      "emoji_or_short": 346,
-      "link_only": 271,
+      "emoji_or_short": 348,
+      "link_only": 276,
       "author_self": 96
     },
     "caveats": [
