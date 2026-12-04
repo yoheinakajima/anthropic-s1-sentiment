@@ -34,23 +34,23 @@
     "Interaction counts are snapshots and grow over time; dates are UTC.",
     "Reposts and off-topic posts were excluded."
   ],
-  "last_updated": "2026-12-03T14:21:47+00:00",
+  "last_updated": "2026-12-04T14:21:00+00:00",
   "counts": {
-    "total": 10274,
-    "hi": 789,
-    "hand": 898,
-    "keyword": 9376
+    "total": 10455,
+    "hi": 799,
+    "hand": 908,
+    "keyword": 9547
   },
   "date_range": [
     "2026-09-01",
-    "2026-12-03"
+    "2026-12-04"
   ],
-  "last_update_note": "2026-12-03 refresh: new raw x_20261203_*; replies refreshed for 10 hi posts dated Dec 2-3; 6 new hi posts hand-scored",
+  "last_update_note": "2026-12-04 refresh: new raw x_20261204_*; replies added for 10 new hi posts; 10 new hi posts hand-scored",
   "replies": {
-    "posts": 789,
-    "posts_with_replies": 601,
+    "posts": 799,
+    "posts_with_replies": 611,
     "raw": 10772,
-    "kept": 10452,
+    "kept": 10605,
     "dropped": {
       "spam": 64,
       "emoji_or_short": 358,
