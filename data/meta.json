@@ -34,28 +34,28 @@
     "Interaction counts are snapshots and grow over time; dates are UTC.",
     "Reposts and off-topic posts were excluded."
   ],
-  "last_updated": "2026-12-16T14:30:15+00:00",
+  "last_updated": "2026-12-17T14:37:15+00:00",
   "counts": {
-    "total": 12627,
-    "hi": 890,
-    "hand": 999,
-    "keyword": 11628
+    "total": 13096,
+    "hi": 964,
+    "hand": 1073,
+    "keyword": 12023
   },
   "date_range": [
     "2026-09-01",
-    "2026-12-16"
+    "2026-12-17"
   ],
-  "last_update_note": "hand-scored 18 new 100+ posts; +refreshes Dec 16",
+  "last_update_note": "hand-scored 74 new 100+ posts; +refreshes Dec 17",
   "replies": {
-    "posts": 890,
-    "posts_with_replies": 678,
-    "raw": 12573,
-    "kept": 11589,
+    "posts": 964,
+    "posts_with_replies": 732,
+    "raw": 13426,
+    "kept": 12342,
     "dropped": {
-      "spam": 69,
-      "emoji_or_short": 455,
-      "link_only": 340,
-      "author_self": 120
+      "spam": 72,
+      "emoji_or_short": 494,
+      "link_only": 363,
+      "author_self": 155
     },
     "caveats": [
       "Replies come from X recent/full-archive search for each conversation, ranked by relevance. The API returned at most ~25 replies per post in one page, so the target cap of 50 was rarely reached; long threads are under-sampled and biased toward replies X ranks highly.",
