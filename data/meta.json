@@ -1,1 +1,69 @@
-{"title":"How X reacted to Anthropic's S-1","events":[{"date":"2026-09-29","label":"Prospectus leak"},{"date":"2026-10-16","label":"Junk credit rating + call to delay"},{"date":"2026-10-20","label":"WSJ reports draft S-1"},{"date":"2026-10-26","label":"Public S-1"},{"date":"2026-10-30","label":"FT: Blackstone sees junk rating post-IPO"},{"date":"2026-11-02","label":"S-1/A: Q3 numbers + $895B commitments"}],"coverage":"X counted about 13,800 non-repost posts matching Anthropic + IPO/S-1/prospectus between Oct 19 and Oct 26 alone. This dataset is a relevance-ranked sample (perhaps 5-10% of total volume), far more complete for posts with real engagement than for low-engagement ones.","caveats":["Hand-scored posts were labeled by judgment; keyword-scored posts use simple word lists and lean toward neutral. Non-English keyword posts mostly fall into the timing topic.","Wire-style headline posts count as commentary.","Posts repeat leaked or reported figures that conflict (e.g., $42B vs $80.7B losses; $518B/$600B/$750B compute). Nothing was fact-checked.","Interaction counts are snapshots and grow over time; dates are UTC.","Reposts and off-topic posts were excluded."],"last_updated":"2026-12-27T14:40:09+00:00","counts":{"total":32906,"hi":1718,"hand":1827,"keyword":31079},"date_range":["2026-09-01","2026-12-27"],"last_update_note":"2026-12-27 refresh: searched X full-archive from 2026-12-25T00:00:00Z with 4 keyword queries plus 15 prior big-account queries (all paged to end), looked up full text for 885 unseen ids; merged 141 raw file(s): +413 new, 1492 refreshed; replies collected for 55 posts (25 newly at >=100 interactions plus posts dated 2026-12-25 or later with >=100 interactions) and rebuilt from all raw_replies files; 25 posts with >=100 interactions hand-scored","replies":{"posts":1718,"posts_with_replies":1444,"raw":28755,"kept":25157,"dropped":{"spam":142,"emoji_or_short":1343,"link_only":779,"author_self":1072},"caveats":["Replies come from X recent/full-archive search for each conversation, ranked by relevance. The API returned at most ~25 replies per post in one page, so the target cap of 50 was rarely reached; long threads are under-sampled and biased toward replies X ranks highly.","Only direct and nested replies in the conversation are included. Quote posts were not collected (time/rate limits), so quote-tweet dunks — often the harshest pushback — are missing.","Spam/promo, self-replies by the original author, link-only and emoji-only/very short replies were dropped by simple rules; some bots surely remain.","Reply sentiment, stance and topic are keyword-scored (not hand-read). Sarcasm, non-English replies and memes are often misread; stance leans on cue words (\"exactly\", \"cope\", \"wrong\", \"?\") and on sentiment sign vs. the original.","For neutral news posts, \"agree\" means positive/approving replies and \"disagree\" means negative/skeptical replies, since there is no opinion to agree with.","Engagement weight = 1 + likes + reposts + replies + quotes of each reply. Combined conversation sentiment weights the original by its own interactions + 1."]}}
+{
+  "title": "How X reacted to Anthropic's S-1",
+  "events": [
+    {
+      "date": "2026-09-29",
+      "label": "Prospectus leak"
+    },
+    {
+      "date": "2026-10-16",
+      "label": "Junk credit rating + call to delay"
+    },
+    {
+      "date": "2026-10-20",
+      "label": "WSJ reports draft S-1"
+    },
+    {
+      "date": "2026-10-26",
+      "label": "Public S-1"
+    },
+    {
+      "date": "2026-10-30",
+      "label": "FT: Blackstone sees junk rating post-IPO"
+    },
+    {
+      "date": "2026-11-02",
+      "label": "S-1/A: Q3 numbers + $895B commitments"
+    }
+  ],
+  "coverage": "X counted about 13,800 non-repost posts matching Anthropic + IPO/S-1/prospectus between Oct 19 and Oct 26 alone. This dataset is a relevance-ranked sample (perhaps 5-10% of total volume), far more complete for posts with real engagement than for low-engagement ones.",
+  "caveats": [
+    "Hand-scored posts were labeled by judgment; keyword-scored posts use simple word lists and lean toward neutral. Non-English keyword posts mostly fall into the timing topic.",
+    "Wire-style headline posts count as commentary.",
+    "Posts repeat leaked or reported figures that conflict (e.g., $42B vs $80.7B losses; $518B/$600B/$750B compute). Nothing was fact-checked.",
+    "Interaction counts are snapshots and grow over time; dates are UTC.",
+    "Reposts and off-topic posts were excluded."
+  ],
+  "last_updated": "2026-12-28T15:03:54+00:00",
+  "counts": {
+    "total": 33439,
+    "hi": 1738,
+    "hand": 1847,
+    "keyword": 31592
+  },
+  "date_range": [
+    "2026-09-01",
+    "2026-12-28"
+  ],
+  "last_update_note": "2026-12-28 refresh: searched X full-archive from 2026-12-26T00:00:00Z with 4 keyword queries plus 15 prior big-account queries (all paged to end), looked up full text for 1054 unseen ids; merged 4618 raw file(s) including 148 new x_20261228 files: +533 new, 662 existing ids seen again in today's raw (147 with higher interactions); replies collected for 45 posts (20 newly at >=100 interactions plus posts dated 2026-12-26 or later with >=100 interactions) and rebuilt from all raw_replies files; 20 posts with >=100 interactions hand-scored",
+  "replies": {
+    "posts": 1738,
+    "posts_with_replies": 1461,
+    "raw": 29286,
+    "kept": 25606,
+    "dropped": {
+      "spam": 143,
+      "emoji_or_short": 1381,
+      "link_only": 791,
+      "author_self": 1098
+    },
+    "caveats": [
+      "Replies come from X recent/full-archive search for each conversation, ranked by relevance. The API returned at most ~25 replies per post in one page, so the target cap of 50 was rarely reached; long threads are under-sampled and biased toward replies X ranks highly.",
+      "Only direct and nested replies in the conversation are included. Quote posts were not collected (time/rate limits), so quote-tweet dunks — often the harshest pushback — are missing.",
+      "Spam/promo, self-replies by the original author, link-only and emoji-only/very short replies were dropped by simple rules; some bots surely remain.",
+      "Reply sentiment, stance and topic are keyword-scored (not hand-read). Sarcasm, non-English replies and memes are often misread; stance leans on cue words (\"exactly\", \"cope\", \"wrong\", \"?\") and on sentiment sign vs. the original.",
+      "For neutral news posts, \"agree\" means positive/approving replies and \"disagree\" means negative/skeptical replies, since there is no opinion to agree with.",
+      "Engagement weight = 1 + likes + reposts + replies + quotes of each reply. Combined conversation sentiment weights the original by its own interactions + 1."
+    ]
+  }
+}
